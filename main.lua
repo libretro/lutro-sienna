@@ -146,12 +146,10 @@ end
 
 function drawIngame()
 	lg.push()
-	lg.translate(-tx-16, -ty-16)
+	lg.translate(-tx, -ty)
 
 	map:setDrawRange(tx,ty,WIDTH,HEIGHT)
 	map:draw()
-
-	lg.translate(4, 17)
 
 	player:draw()
 
